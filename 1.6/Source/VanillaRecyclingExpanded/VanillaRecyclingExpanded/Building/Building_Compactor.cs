@@ -65,7 +65,10 @@ namespace VanillaRecyclingExpanded
                 if (this.IsHashIntervalTick(interval))
                 {
                     InternalDefOf.VRecyclingE_Compactor.PlayOneShot(new TargetInfo(this.Position, this.Map));
-                    GasUtility.AddGas(this.InteractionCell, this.MapHeld, GasType.ToxGas, 300);
+                    if (ModsConfig.BiotechActive)
+                    {
+                        GasUtility.AddGas(this.InteractionCell, this.MapHeld, GasType.ToxGas, 300);
+                    }
                     tickCounter = 0;
                 }
             }

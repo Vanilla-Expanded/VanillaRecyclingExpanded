@@ -51,10 +51,10 @@ namespace VanillaRecyclingExpanded
             }
             if (operatingEffecter == null)
             {
-                operatingEffecter = def.building.wastepackAtomizerOperationEffecter.Spawn();
-                operatingEffecter.Trigger(this, new TargetInfo(InteractionCell, base.Map));
+                operatingEffecter = def.building.wastepackAtomizerOperationEffecter?.Spawn();
+                operatingEffecter?.Trigger(this, new TargetInfo(InteractionCell, base.Map));
             }
-            operatingEffecter.EffectTick(this, new TargetInfo(InteractionCell, base.Map));
+            operatingEffecter?.EffectTick(this, new TargetInfo(InteractionCell, base.Map));
         }
 
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
