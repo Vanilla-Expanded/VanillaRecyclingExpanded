@@ -14,10 +14,6 @@ namespace VanillaRecyclingExpanded
 
         public override bool HasJobOnThing(Pawn pawn, Thing t, bool forced = false)
         {
-            if (!ModLister.CheckBiotech("Haul to atomizer"))
-            {
-                return false;
-            }
             if (t.IsForbidden(pawn))
             {
                 return false;

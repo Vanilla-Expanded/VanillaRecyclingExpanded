@@ -13,6 +13,7 @@ namespace VanillaRecyclingExpanded
         public static SoundDef VRecyclingE_Compactor;
         public static SoundDef VRecyclingE_MeleeHit_TrashBrick;
 
+        [MayRequireBiotech]
         public static ThingDef WastepackAtomizer;
         public static ThingDef VRecyclingE_GarbageCompactor;
         public static ThingDef VRecyclingE_AlloypackSplitter;

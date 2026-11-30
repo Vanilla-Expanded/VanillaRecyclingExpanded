@@ -40,11 +40,6 @@ namespace VanillaRecyclingExpanded
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
-            if (!ModLister.CheckBiotech("Atomizer"))
-            {
-                parent.Destroy();
-                return;
-            }
             base.PostSpawnSetup(respawningAfterLoad);
             powerComp = parent.TryGetComp<CompPowerTrader>();
         }

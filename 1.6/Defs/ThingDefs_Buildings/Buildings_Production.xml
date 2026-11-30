@@ -265,7 +265,7 @@
 		<costList>
 			<Steel>150</Steel>
 			<Plasteel>50</Plasteel>
-			<PowerfocusChip>1</PowerfocusChip>
+			<PowerfocusChip MayRequire="Ludeon.RimWorld.Royalty">1</PowerfocusChip>
 		</costList>
 		<altitudeLayer>Building</altitudeLayer>
 		<useHitPoints>True</useHitPoints>
